@@ -26,3 +26,5 @@ React Native • Expo • Firebase (Auth + Firestore) • React Navigation • F
 4. Escaneie o QR code com o app **Expo Go** ou abra no emulador.
 
 > Para usar seu próprio backend, troque as credenciais em `firebase.js` pelas do seu projeto Firebase.
+
+▶️ **[Testar o app online](https://snack.expo.dev/@isadoraeler/trabalho-customer-insights)**
